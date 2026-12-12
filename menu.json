@@ -1,0 +1,5 @@
+[
+  {"id": 1, "name": "Paneer Rice Bowl", "vendor": "Central Canteen", "price": 95, "description": "Rice, paneer, seasonal vegetables and a mild house sauce."},
+  {"id": 2, "name": "Masala Dosa", "vendor": "South Corner", "price": 70, "description": "Crisp dosa served with sambar and coconut chutney."},
+  {"id": 3, "name": "Veg Sandwich", "vendor": "Green Cafe", "price": 55, "description": "Toasted bread with vegetables and mint spread."}
+]

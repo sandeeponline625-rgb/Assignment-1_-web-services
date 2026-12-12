@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusEats - Campus food, made simple</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%274%27 fill=%27%230b7a75%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="/assets/campus-mark.svg" alt="CampusEats mark" width="48" height="48">
+      <div><strong>CampusEats</strong><span>Campus food, made simple</span></div>
+    </div>
+    <span class="campus-pill">Campus demo</span>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">YOUR CAMPUS FOOD HUB</p>
+      <h1>Good food. Less waiting.</h1>
+      <p>Browse campus vendors, see today's menu, and choose pickup or campus delivery.</p>
+    </section>
+    <section class="menu-section" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">AVAILABLE NOW</p><h2 id="menu-title">Popular menu items</h2></div>
+        <span id="item-count" class="count">Loading menu…</span>
+      </div>
+      <div id="menu-list" class="menu-grid" aria-live="polite"></div>
+      <p id="load-status" class="status" role="status">Loading the demo menu from the local JSON API…</p>
+    </section>
+  </main>
+  <footer>CampusEats coursework demo · Sample menu data only</footer>
+</body>
+</html>
